@@ -1,0 +1,127 @@
+[
+        {
+        "name": "Helldivers 2",
+        "price": 799.99,
+        "categories": [
+            "Shooter",
+            "Ciencia ficción",
+            "TPS"
+        ],
+        "rating": 4.5,
+        "reviews": 105389,
+        "platforms": [
+            "PC",
+            "XB",
+            "PS"
+        ],
+        "imgUrl": "https://i.blogs.es/b57a2b/helldivers-2-pc/500_333.webp"
+    },{
+        "name": "Hollow Knigth: Voidhearth Edition",
+        "price": 329.00,
+        "categories": [
+            "Paltaformero",
+            "Exploración",
+            "Acción"
+        ],
+        "rating": 5,
+        "reviews": 130050,
+        "platforms": [
+            "PC",
+            "XB",
+            "PS",
+            "NS"
+        ],
+        "imgUrl": "https://cdn.mos.cms.futurecdn.net/y4gqnPDjyQY3pDQvGoq2b4-1200-80.jpg"
+    },{
+        "name": "Hollow Knigth: Silksong",
+        "price": 250.00,
+        "categories": [
+            "Paltaformero",
+            "Exploración",
+            "Acción"
+        ],
+        "rating": 5,
+        "reviews": 200450,
+        "platforms": [
+            "PC",
+            "XB",
+            "PS",
+            "NS"
+        ],
+        "imgUrl": "https://www.donttrustpatches.com/wp-content/uploads/2025/09/Silksong-Review.jpg"
+    },{
+        "name": "Minecraft",
+        "price": 799.00,
+        "categories": [
+            "Aventura",
+            "Mundo abierto",
+            "Creatividad"
+        ],
+        "rating": 5,
+        "reviews": 1899234,
+        "platforms": [
+            "PC",
+            "XB",
+            "PS",
+            "NS"
+        ],
+        "imgUrl": "https://gaming-cdn.com/images/products/442/616x353/minecraft-java-and-bedrock-edition-pc-mac-cover.jpg?v=1769503807"
+    },{
+        "name": "God of War: Trilogy Remake",
+        "price": 1999.99,
+        "categories": [
+            "Acción",
+            "Aventura",
+            "Gore"
+        ],
+        "rating": 3,
+        "reviews": 230090,
+        "platforms": [
+            "PS",
+            "PC"
+        ],
+        "imgUrl": "https://i0.wp.com/www.pcmrace.com/wp-content/uploads/2026/02/GoW-Trilogy_02-12-26.jpg"
+    },{
+        "name": "Halo 4",
+        "price": 1599.99,
+        "categories": [
+            "Acción",
+            "Ciencia ficción",
+            "FPS"
+        ],
+        "rating": 3.5,
+        "reviews": 406798,
+        "platforms": [
+            "XB",
+            "PC"
+        ],
+        "imgUrl": "https://i.guim.co.uk/img/static/sys-images/Observer/Pix/pictures/2012/11/1/1351784671078/Halo-4-games-010.jpg?width=465&dpr=1&s=none&crop=none"
+    },{
+        "name": "Lethal Company",
+        "price": 1200.99,
+        "categories": [
+            "Acción",
+            "Ciencia ficción"
+        ],
+        "rating": 4.5,
+        "reviews": 9999999,
+        "platforms": [
+            "PC"
+        ],
+        "imgUrl": "https://gaming-cdn.com/images/products/15274/616x353/lethal-company-pc-juego-steam-cover.jpg?v=1699271176"
+    },{
+        "name": "Metroid Prime Remastered",
+        "price": 1200.99,
+        "categories": [
+            "Acción",
+            "Ciencia ficción",
+            "FPS"
+        ],
+        "rating": 5,
+        "reviews": 9999999,
+        "platforms": [
+            "NS"
+        ],
+        "imgUrl": "https://i.blogs.es/5056f7/metroid_prime_remastered/1366_2000.jpeg"
+    }
+]
